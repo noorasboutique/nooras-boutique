@@ -11,7 +11,7 @@
    ============================================================ */
 
 window.NOORAS_COUNTS = {
-  instagram: 14000,
+  instagram: 15000,
   tiktok: 28100,
-  facebook: 34000
+  facebook: 36000
 };
